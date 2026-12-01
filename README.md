@@ -16,7 +16,9 @@
 
 ## About me
 
-I'm a programming student at UTN in Córdoba, Argentina, with only my thesis remaining. I build full-stack applications with Java, Spring Boot, and Angular. My background in customer service taught me to communicate clearly and adapt quickly. I'm looking for my first software development role on a collaborative team.
+I'm a UTN-trained programmer based in Córdoba, Argentina. I enjoy building full-stack apps with Java, Spring Boot, and Angular, and I'm looking for my first software development role. Working in customer service taught me to communicate clearly and adapt on the fly.
+
+Outside of tech, I like going to the gym, traveling, meeting new people, exploring different cultures, and trying new things.
 
 ## Tech stack
 
