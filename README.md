@@ -16,9 +16,7 @@
 
 ## About me
 
-**Open to my first professional software development role.** I'd like to build new features on a Scrum team and grow through code reviews and feedback.
-
-I completed my programming coursework at Universidad Tecnológica Nacional (UTN), with my thesis pending. I build across the stack and use AI to prototype, test, and document software.
+I'm a programming student at UTN in Córdoba, Argentina, with only my thesis remaining. I build full-stack applications with Java, Spring Boot, and Angular. My background in customer service taught me to communicate clearly and adapt quickly. I'm looking for my first software development role on a collaborative team.
 
 ## Tech stack
 
