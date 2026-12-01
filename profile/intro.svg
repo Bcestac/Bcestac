@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="10" viewBox="0 0 144 10" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .accent { animation: draw 1.4s ease-out both; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 114; } to { stroke-dashoffset: 0; } }
+  </style>
+  <path d="M4 5h136" stroke="#8b949e" stroke-opacity=".36" stroke-width="2" stroke-linecap="round"/>
+  <path class="accent" d="M4 5h136" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-dasharray="136" stroke-dashoffset="0"/>
+</svg>
