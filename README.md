@@ -1,4 +1,4 @@
-<h1 align="center">Benjamín Cestac</h1>
+<h1 align="center"><img src="./profile/banner.png" width="760" alt="Benjamín Cestac"></h1>
 
 <p align="center">
   <strong>Junior Full-Stack Developer</strong><br>
@@ -11,9 +11,9 @@
 
 ## About me
 
-I'm looking for my first professional role in software development. I'd like to join a Scrum team, help build a product or feature from the ground up, and learn through code reviews and feedback.
+**Open to my first professional software development role.** I'd like to build new features on a Scrum team and grow through code reviews and feedback.
 
-I completed my programming coursework at Universidad Tecnológica Nacional (UTN) and have my thesis pending. I enjoy building features from the API to the interface. I'm interested in using AI to prototype, test, and document software, and in building AI-assisted features that help people learn.
+I completed my programming coursework at Universidad Tecnológica Nacional (UTN), with my thesis pending. I build across the stack and use AI to prototype, test, and document software.
 
 ## Tech stack
 
