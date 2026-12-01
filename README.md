@@ -5,6 +5,11 @@
   Córdoba, Argentina
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/benjamin-cestac-a60324364/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:bcestac12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email Benjamin Cestac"></a>
+</p>
+
 <p align="center" aria-hidden="true">
   <img src="./profile/intro.svg" width="144" height="10" alt="">
 </p>
