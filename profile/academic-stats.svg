@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="165" viewBox="0 0 360 165" role="img" aria-labelledby="title description">
+  <title id="title">Academic contributions</title>
+  <desc id="description">84 pull requests merged across 4 private university project repositories.</desc>
+  <rect x=".5" y=".5" width="359" height="164" rx="4.5" fill="#0d1117" stroke="#e4e2e2"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica Neue, sans-serif">
+    <text x="25" y="35" fill="#58a6ff" font-size="18" font-weight="600">Academic contributions</text>
+    <text x="25" y="97" fill="#f0f6fc" font-size="36" font-weight="700">84</text>
+    <text x="25" y="124" fill="#c3d1d9" font-size="13">Merged pull requests</text>
+    <text x="208" y="97" fill="#f0f6fc" font-size="36" font-weight="700">4</text>
+    <text x="208" y="124" fill="#c3d1d9" font-size="13">Private repositories</text>
+  </g>
+  <path d="M184 62v65" stroke="#30363d"/>
+</svg>

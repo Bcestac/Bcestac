@@ -43,9 +43,9 @@ An Angular and TypeScript site for showcasing photography projects. [View the so
 
 ## GitHub stats
 
-Public activity from [412475-Cestac](https://github.com/412475-Cestac).
+Academic contributions are a verified snapshot. Language usage comes from public repositories.
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="./profile/stats.svg" width="320" alt="Public GitHub activity"></a>
+  <img src="./profile/academic-stats.svg" width="320" alt="Academic contributions: 84 merged pull requests across four private repositories">
   <a href="https://github.com/anuraghazra/github-readme-stats"><img src="./profile/top-languages.svg" width="320" alt="Languages in public repositories"></a>
 </p>
